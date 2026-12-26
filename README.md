@@ -1,8 +1,12 @@
-# Hi, I'm Karthik
+# Hi, I'm Karthik 👋
 
-I'm a 2nd-year B.Tech CSE (Cybersecurity) student at SRMIST, graduating in 2029. I work mostly in Python, and I'm interested in honeypots, threat detection and open source security tools.
+**I like building things that catch attackers, and CTF challenges that make you think like one.**
 
-Currently learning Django and getting into open source.
+I'm a 2nd-year cybersecurity student at SRMIST. Most of what I build is in Python, and sometimes I make LEDs do pretty things with an ESP32.
+
+- 🍯 **Exploring:** honeypots, threat detection and digital forensics
+- 🌱 **Learning:** Django, and how to be useful in open source
+- 🚩 **Made:** [Origami Bird](https://github.com/HackTheBox-SRMIST/wtf3-challenges/pull/8), a forensics challenge for HackTheBox SRMIST's WTF 3.0 CTF
 
 ## Projects
 
@@ -10,10 +14,6 @@ Currently learning Django and getting into open source.
 - **[Skein](https://github.com/sudo-kk/skein)**: fraud ring detection using velocity features and graph analysis
 - **[TapFix](https://github.com/sudo-kk/tapfix-api)**: turns support articles into validated, step-by-step fixes
 - **[PlantAI](https://github.com/sudo-kk/plant-ai-detection)**: plant disease diagnosis from leaf photos. Overall winner, Google DeepMind Nano Banana Hackathon 2025
-
-## Open source
-
-- [Origami Bird](https://github.com/HackTheBox-SRMIST/wtf3-challenges/pull/8): a forensics challenge for HackTheBox SRMIST
 
 ## Tools I use
 
